@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv*/
+.pytest_cache/
+.env
+.env.*
+logs/
+datasets/
+checkpoints/
+*.pt
+*.pth
+*.pkl
+*.ckpt
+*.npy
+*.npz
+*.safetensors
